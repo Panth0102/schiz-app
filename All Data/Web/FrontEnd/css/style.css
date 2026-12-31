@@ -1,0 +1,72 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    background-color: #e0f2f7; /* Lighter, warmer blue */
+    display: flex;
+}
+.log_in {
+    width: 60%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.log_in_form{
+    width: 50%;
+    border-radius: 15px; /* Slightly larger, consistent border-radius */
+    padding: 10%;
+    background-color: rgba(255, 255, 255, 0.9); /* More opaque background */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #b3e0ff; /* Softer border color */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+.log_in_form>input{
+    padding: 12px;
+    width: 100%;
+    border: 1px solid #ccc; /* Add a subtle border */
+    border-radius: 8px; /* Consistent border-radius */
+    margin-bottom: 15px; /* Spacing between inputs */
+    font-size: 1rem;
+    transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+.log_in_form>input:focus {
+    border-color: #80bdff;
+    outline: none;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+.log_in_form>:last-child{
+    background-color: #007bff; /* A more standard, pleasing blue */
+    color: white;    
+    cursor: pointer;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease-in-out;
+}
+.log_in_form>:last-child:hover {
+    background-color: #0056b3;
+}
+.image_front_page{
+    width: 40%;
+    height: 100vh;
+    background-color: white;
+}
